@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>F2ST_Siam - Minecraft Hub</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#0d1117;
+    color:white;
+}
+
+header{
+    background:#111827;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    border-bottom:2px solid #22c55e;
+    z-index:100;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#22c55e;
+    text-shadow:0 0 15px #22c55e;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#22c55e;
+}
+
+.hero{
+    height:85vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1542751110-97427bbecf20?q=80&w=1920");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:70px;
+    color:#22c55e;
+    text-shadow:0 0 20px #22c55e;
+}
+
+.hero p{
+    font-size:22px;
+    margin-top:15px;
+    color:#d1d5db;
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    margin:10px;
+    background:#22c55e;
+    color:black;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px #22c55e;
+}
+
+section{
+    padding:70px 8%;
+}
+
+h2{
+    text-align:center;
+    color:#22c55e;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#161b22;
+    padding:25px;
+    border-radius:15px;
+    border:2px solid #1f2937;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    border-color:#22c55e;
+    box-shadow:0 0 20px rgba(34,197,94,.5);
+}
+
+.card h3{
+    color:#22c55e;
+    margin-bottom:15px;
+}
+
+footer{
+    background:#111827;
+    text-align:center;
+    padding:30px;
+    border-top:2px solid #22c55e;
+    color:#9ca3af;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">⚡ F2ST_Siam</div>
+
+    <nav>
+        <a href="#mods">Mod Packs</a>
+        <a href="#textures">Texture Packs</a>
+        <a href="#fps">FPS Boost</a>
+        <a href="#servers">Servers</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>F2ST_Siam</h1>
+    <p>Your Ultimate Minecraft Hub</p>
+
+    <div class="buttons">
+        <a href="#mods" class="btn">Explore</a>
+        <a href="#servers" class="btn">Servers</a>
+    </div>
+</section>
+
+<section id="mods">
+    <h2>📦 Mod Packs</h2>
+
+    <div class="cards">
+        <div class="card"><h3>Better Minecraft</h3></div>
+        <div class="card"><h3>All The Mods 10</h3></div>
+        <div class="card"><h3>Prominence II</h3></div>
+        <div class="card"><h3>DawnCraft</h3></div>
+        <div class="card"><h3>RLCraft</h3></div>
+        <div class="card"><h3>Create: Perfect World</h3></div>
+    </div>
+</section>
+
+<section id="textures">
+    <h2>🎨 Texture Packs</h2>
+
+    <div class="cards">
+        <div class="card"><h3>Faithful 32x</h3></div>
+        <div class="card"><h3>Bare Bones</h3></div>
+        <div class="card"><h3>Stay True</h3></div>
+        <div class="card"><h3>Patrix</h3></div>
+        <div class="card"><h3>ModernArch</h3></div>
+        <div class="card"><h3>Dandelion X</h3></div>
+    </div>
+</section>
+
+<section id="fps">
+    <h2>⚡ FPS Boost</h2>
+
+    <div class="cards">
+        <div class="card"><h3>Sodium</h3></div>
+        <div class="card"><h3>Lithium</h3></div>
+        <div class="card"><h3>FerriteCore</h3></div>
+        <div class="card"><h3>EntityCulling</h3></div>
+        <div class="card"><h3>ImmediatelyFast</h3></div>
+        <div class="card"><h3>ModernFix</h3></div>
+    </div>
+</section>
+
+<section id="servers">
+    <h2>🌍 Best Minecraft Servers</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🔥 Hypixel</h3>
+            <p>IP: mc.hypixel.net</p>
+        </div>
+
+        <div class="card">
+            <h3>⚔️ MineBerry</h3>
+            <p>IP: play.mineberry.org</p>
+        </div>
+
+        <div class="card">
+            <h3>🌎 Complex Gaming</h3>
+            <p>IP: hub.mc-complex.com</p>
+        </div>
+
+        <div class="card">
+            <h3>🏰 ManaCube</h3>
+            <p>IP: play.manacube.com</p>
+        </div>
+
+        <div class="card">
+            <h3>🧱 Purple Prison</h3>
+            <p>IP: purpleprison.net</p>
+        </div>
+
+        <div class="card">
+            <h3>💎 CubeCraft</h3>
+            <p>IP: play.cubecraft.net</p>
+        </div>
+
+        <div class="card">
+            <h3>🐝 The Hive</h3>
+            <p>IP: geo.hivebedrock.network</p>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>👤 About</h2>
+    <p style="text-align:center;font-size:20px;">
+        Welcome to <b>F2ST_Siam</b>, your Minecraft hub for mod packs,
+        texture packs, FPS boosts, and the best Minecraft servers.
+    </p>
+</section>
+
+<footer>
+    © 2026 F2ST_Siam - Minecraft Community
+</footer>
+
+</body>
+</html>
